@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+
+  <title>Cidade Acorda — Sorteador</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <main class="app">
+
+    <header class="header">
+      <div>
+        <p class="eyebrow">JOGO DE DEDUÇÃO SOCIAL</p>
+        <h1>🌙 Cidade Acorda</h1>
+        <p class="subtitle">
+          Uma cidade. Segredos. Um assassino entre nós.
+        </p>
+      </div>
+
+      <span class="status" id="status">Novo jogo</span>
+    </header>
+
+    <nav class="steps" aria-label="Etapas">
+      <span class="step active" id="step1">1. Configuração</span>
+      <span class="step" id="step2">2. Participantes</span>
+      <span class="step" id="step3">3. Partida</span>
+    </nav>
+
+    <div id="appContent"></div>
+
+    <footer>
+      Cidade Acorda · Sorteador de personagens
+    </footer>
+
+  </main>
+
+<!-- Telas -->
+<script src="js/pages/setup.js"></script>
+<script src="js/pages/registration.js"></script>
+<script src="js/pages/game.js"></script>
+
+<!-- Carrega o HTML uma única vez -->
+<script src="js/pages-loader.js"></script>
+
+<!-- Sistema -->
+<script src="js/config.js"></script>
+<script src="js/state.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/roles.js"></script>
+<script src="js/players.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
